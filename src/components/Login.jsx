@@ -14,7 +14,7 @@ const Login = ({ onLogin, onSwitchToSignup }) => {
 
         // Simulate API call
         setTimeout(() => {
-            if (username && password.length >= 6) {
+            if (username=='admin' && password=='admin') {
                 onLogin();
             } else {
                 setError('Invalid username or password.');
