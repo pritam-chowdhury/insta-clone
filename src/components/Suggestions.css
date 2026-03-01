@@ -1,0 +1,154 @@
+.suggestions-container {
+    width: 320px;
+    padding: 30px 0 0 10px;
+    /* Slight left padding buffer */
+    display: block;
+    /* Hidden on smaller screens via media query on parent */
+}
+
+/* Hide on resize */
+@media (max-width: 1160px) {
+    .suggestions-container {
+        display: none;
+    }
+}
+
+.suggestions-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.user-profile-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.suggestion-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.suggestion-avatar.big {
+    width: 44px;
+    height: 44px;
+}
+
+.user-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.username-bold {
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.fullname-gray {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.switch-btn {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.switch-btn:hover {
+    color: var(--text-primary);
+    /* Use white on hover or keep blue */
+    opacity: 0.8;
+}
+
+.suggestions-title-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.suggestions-title {
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.see-all-btn {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.see-all-btn:hover {
+    opacity: 0.7;
+}
+
+.user-profile-info-link {
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+}
+
+.username-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.username-link:hover {
+    text-decoration: underline;
+}
+
+.suggestions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.suggestion-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.suggestion-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.suggestion-reason {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.follow-btn {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.follow-btn:hover {
+    color: var(--text-primary);
+}
+
+.suggestions-footer {
+    font-size: 12px;
+    color: #555;
+    /* Darker gray */
+    line-height: 1.5;
+}
+
+.suggestions-footer p {
+    margin-bottom: 16px;
+}
+
+.copyright {
+    text-transform: uppercase;
+}

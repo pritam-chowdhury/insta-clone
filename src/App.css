@@ -1,0 +1,30 @@
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--background);
+    color: var(--text-primary);
+}
+
+.main-content {
+    flex: 1;
+    margin-left: var(--sidebar-width);
+    /* Match sidebar width */
+    display: flex;
+    justify-content: center;
+    transition: margin-left 0.3s ease;
+}
+
+.content-container {
+    display: flex;
+    width: 100%;
+    max-width: 1024px;
+    /* Standard constraint for content area */
+    /* Or actually, max-width is usually constrained by the flex children gap + widths */
+    justify-content: center;
+}
+
+@media (max-width: 1264px) {
+    .main-content {
+        margin-left: var(--sidebar-width-small);
+    }
+}

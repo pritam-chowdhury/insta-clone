@@ -1,0 +1,159 @@
+/* Login.css */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Center vertically */
+    min-height: 100vh;
+    background-color: #fafafa;
+    /* Light gray background like Instagram web */
+    padding: 20px;
+}
+
+.login-card {
+    background-color: white;
+    border: 1px solid #dbdbdb;
+    padding: 40px;
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-logo {
+    font-family: 'Grand Hotel', cursive;
+    /* Or a suitable fallback for the logo font */
+    font-size: 3rem;
+    margin-bottom: 40px;
+    background: -webkit-linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: default;
+    user-select: none;
+}
+
+.login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-input {
+    background-color: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    padding: 9px 8px;
+    /* Slightly taller padding */
+    font-size: 14px;
+    outline: none;
+    color: #262626;
+    transition: border-color 0.2s;
+}
+
+.login-input:focus {
+    border-color: #a8a8a8;
+}
+
+.login-input::placeholder {
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+.login-button {
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 16px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+    /* Spacing from inputs */
+    transition: opacity 0.2s;
+}
+
+.login-button:hover {
+    background-color: #1877f2;
+}
+
+.login-button:disabled {
+    opacity: 0.7;
+    cursor: default;
+    background-color: #b2dffc;
+    /* Lighter blue for disabled state */
+}
+
+.divider {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.line {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+}
+
+.or-text {
+    margin: 0 15px;
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.forgot-password {
+    color: #00376b;
+    font-size: 12px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+.error-message {
+    color: #ed4956;
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.signup-text {
+    font-size: 14px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.signup-link {
+    color: #0095f6;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.signup-link:hover {
+    color: #1877f2;
+}
+
+.signup-instruction {
+    color: #8e8e8e;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 20px;
+    margin: 0 40px 10px;
+    text-align: center;
+}
+
+.signup-terms {
+    color: #8e8e8e;
+    font-size: 12px;
+    line-height: 16px;
+    margin: 10px 0;
+    text-align: center;
+}

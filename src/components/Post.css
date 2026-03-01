@@ -1,0 +1,183 @@
+.post {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 20px;
+    max-width: 470px;
+    /* Standard feed width */
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 4px;
+    /* Slight padding */
+}
+
+.post-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-avatar-ring {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    /* Optional: linear-gradient border if story exists, skipping for post header for simplicity */
+}
+
+.post-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.post-user-details {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.post-username-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.post-username-link:hover {
+    text-decoration: underline;
+}
+
+.post-username {
+    font-weight: 600;
+    font-size: 14px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.post-username:hover {
+    opacity: 0.7;
+}
+
+.post-time {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.post-more-btn {
+    color: var(--text-primary);
+    padding: 8px;
+}
+
+.post-image-container {
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    /* Subtle border for dark mode contrast */
+    display: flex;
+    align-items: center;
+    background-color: #000;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+    /* Placeholder min height */
+    object-fit: cover;
+}
+
+.post-footer {
+    padding-top: 12px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.action-btn {
+    padding: 8px 0;
+    /* Vertical padding only to match alignment */
+    transition: transform 0.1s;
+}
+
+.action-btn:active {
+    transform: scale(0.9);
+}
+
+.action-btn.liked {
+    color: var(--red);
+    animation: likeBounce 0.3s;
+}
+
+@keyframes likeBounce {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.post-likes {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.post-caption {
+    font-size: 14px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.post-username-caption {
+    font-weight: 600;
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+.post-comments-link {
+    color: var(--text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.post-add-comment {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.post-add-comment input {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    width: 100%;
+    outline: none;
+    padding: 4px 0;
+}
+
+.post-add-comment input::placeholder {
+    color: var(--text-secondary);
+}
+
+.emoji-icon {
+    color: var(--text-secondary);
+    cursor: pointer;
+}
